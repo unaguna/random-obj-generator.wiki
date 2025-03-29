@@ -8,6 +8,9 @@ The values are converted in the following order.
 
 1. Value generation for each mode
 
+1. `--list` if `--pickle` is specified
+    - see also [#273](../issues/273)
+
 1. `--pickle`: Any to bytes
     - implemented in [#273](../issues/273)
 
@@ -16,7 +19,9 @@ The values are converted in the following order.
 
 1. `--iso` and `--fmt`: Any to str
 
-1. final print
+1. `--list` if `--pickle` is NOT specified
+
+1. final print (--repeat)
     - `--pprint`
         - see also [#272](../issues/272)
     - `--repr`
