@@ -1,4 +1,10 @@
+When the command is executed, values of different types are generated for each mode. In all cases, the output is sent to standard output or a file, so it is converted to some form (mainly a string).
+
+The conversion method can be specified as an option, but since multiple options can be specified, the order of processing defines the specification.
+
 ## steps
+
+The values are converted in the following order.
 
 1. Value generation for each mode
 
