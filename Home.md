@@ -1,2 +1,2 @@
 - Command
-    - [Format Steps](format-step)
+    - [Format Steps](Format-steps)
